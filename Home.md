@@ -1,1 +1,1 @@
-# Welcome to the Stale Wiki
+A `programming-language` called Stale has a `machine-code` conversion function. It is still far from finished and is only a recent development. But in order to reach our objective. also provide a robust, practical programming language. For Stale, I've made the decision to start a wiki.
